@@ -58,6 +58,7 @@ in
     
     # Infrastructure
     terraform
+    opentofu
     
     # Other
     jujutsu  # jj version control
