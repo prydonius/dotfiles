@@ -46,6 +46,7 @@ in
     # Development tools
     git
     gh
+    pnpm
     
     # Go
     go
